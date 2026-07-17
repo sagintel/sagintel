@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Rodrigue! 👋
 
-<!--
-**sagintel/sagintel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a passionate **Software Engineer & AI Enthusiast** based in Burundi- DRC, building modern mobile and web experiences.
 
-Here are some ideas to get you started:
+### 🛠️ What I Do
+- 📱 **Mobile & Web Development** (Crafting responsive, clean, and user-centric apps)
+- 🤖 **AI Integration** (Exploring generative models, voice synthesis, and real-time animation)
+- 🌐 **Open Source** (Always excited to collaborate and help fellow developers grow)
+- 🌐 **Architecture:** System Design, Microservices, Software Architecture Patterns
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📈 My Tech Stack & Tools
+- **Languages:** Python, TypeScript, JavaScript, HTML/CSS
+- **Frameworks & Libraries:** React, Node.js, Three.js (3D web graphics)
+- **Special Interests:** AI/ML, Voice Synthesis, Portrait Animation
+
+### 📫 Let's Connect!
+- 💼 [LinkedIn](https://linkedin.com/in/rodrigue-butoyi-71a0191aa)
+- 🌐 [Personal Website](https://sagintel.github.io)
+- ✉️ Feel free to reach out to me for collaboration, project ideas, or just to chat about tech!
