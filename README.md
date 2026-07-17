@@ -1,6 +1,6 @@
 # Hi there, I'm Rodrigue! 👋
 
-I'm a passionate **Software Engineer & AI Enthusiast** based in Burundi- DRC, building modern mobile and web experiences.
+I'm a passionate **Software Engineer & AI Enthusiast** based in Burundi- DRC, building modern mobile,web and AI integrations experiences.
 
 ### 🛠️ What I Do
 - 📱 **Mobile & Web Development** (Crafting responsive, clean, and user-centric apps)
